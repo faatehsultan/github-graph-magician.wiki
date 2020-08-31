@@ -21,6 +21,3 @@ It means that there is no config.json file or you have stored it to a wrong loca
 * Never modify anything in the downloaded archive. 
 * A config file of later version won't work with gh_graph_magician of older version and vice versa
 * You can contribute [here](https://github.com/faatehsultan/github-graph-magician) 😀
-***
-## Developer
-[**Syed Faateh Sultan Kazmi**](https://github.com/faatehsultan)
